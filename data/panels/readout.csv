@@ -1,0 +1,16 @@
+model,task,q,selective,eligible
+4B,T1,0.000999800039992,False,False
+4B,T2,0.1859628074385123,True,False
+4B,T3,1.0,False,False
+4B,T4,1.0,False,False
+4B,T5,1.0,False,False
+0.8B,T1,1.0,False,False
+0.8B,T2,1.0,True,False
+0.8B,T3,1.0,False,False
+0.8B,T4,1.0,False,False
+0.8B,T5,1.0,True,False
+2B Base,T1,1.0,False,False
+2B Base,T2,1.0,True,False
+2B Base,T3,0.5288942211557688,False,False
+2B Base,T4,1.0,False,False
+2B Base,T5,0.000999800039992,False,False

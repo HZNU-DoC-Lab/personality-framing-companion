@@ -1,0 +1,16 @@
+Model,Task,Readout q,Selective,Process eligible
+4B,T1,0.0009998,No,No
+4B,T2,0.185963,Yes,No
+4B,T3,1,No,No
+4B,T4,1,No,No
+4B,T5,1,No,No
+0.8B,T1,1,No,No
+0.8B,T2,1,Yes,No
+0.8B,T3,1,No,No
+0.8B,T4,1,No,No
+0.8B,T5,1,Yes,No
+2B Base,T1,1,No,No
+2B Base,T2,1,Yes,No
+2B Base,T3,0.528894,No,No
+2B Base,T4,1,No,No
+2B Base,T5,0.0009998,No,No

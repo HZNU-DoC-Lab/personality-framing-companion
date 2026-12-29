@@ -1,0 +1,52 @@
+models:
+  qwen35_4b:
+    hf_id: Qwen/Qwen3.5-4B
+    revision: 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+    prompt_mode: chat
+    enable_thinking: false
+    dtype: bfloat16
+    max_length: 256
+    role: primary
+    license: apache-2.0
+    lens:
+      repo_id: neuronpedia/jacobian-lens
+      revision: a4114d7752d11eb546e6cf372213d7e75526d3a1
+      path: qwen3.5-4b/jlens/Salesforce-wikitext/Qwen3.5-4B_jacobian_lens_n1000.pt
+  qwen35_08b:
+    hf_id: Qwen/Qwen3.5-0.8B
+    revision: 2fc06364715b967f1860aea9cf38778875588b17
+    prompt_mode: chat
+    enable_thinking: false
+    dtype: bfloat16
+    max_length: 256
+    role: scale_control
+    license: apache-2.0
+    lens:
+      repo_id: neuronpedia/jacobian-lens
+      revision: a4114d7752d11eb546e6cf372213d7e75526d3a1
+      path: qwen3.5-0.8b/jlens/Salesforce-wikitext/Qwen3.5-0.8B_jacobian_lens.pt
+  qwen35_2b_base:
+    hf_id: Qwen/Qwen3.5-2B-Base
+    revision: b1485b2fa6dfa1287294f269f5fb618e03d52d7c
+    prompt_mode: completion
+    enable_thinking: false
+    dtype: bfloat16
+    max_length: 256
+    role: pretraining_control
+    license: apache-2.0
+    lens:
+      repo_id: neuronpedia/jacobian-lens
+      revision: a4114d7752d11eb546e6cf372213d7e75526d3a1
+      path: qwen3.5-2b-pt/jlens/Salesforce-wikitext/Qwen3.5-2B-Base_jacobian_lens.pt
+  olmo2_1b_instruct:
+    hf_id: allenai/OLMo-2-0425-1B-Instruct
+    revision: 48d788eca847d4d7548f375ad03d3c9312f6139e
+    prompt_mode: chat
+    dtype: bfloat16
+    max_length: 256
+    role: cross_family
+    license: apache-2.0
+jacobian_lens:
+  git_url: https://github.com/anthropics/jacobian-lens.git
+  revision: 581d398613e5602a5af361e1c34d3a92ea82ba8e
+  license: apache-2.0

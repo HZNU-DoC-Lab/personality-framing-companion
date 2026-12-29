@@ -1,0 +1,3 @@
+model,analysis,status,reason
+qwen35_4b,ridge,unavailable,invalid axis
+qwen35_08b,ridge,unavailable,invalid axis

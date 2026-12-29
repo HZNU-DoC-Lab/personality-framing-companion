@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this version and credit the original data sources when applicable."
+title: "Personality Framing and Intervention Strength"
+type: software
+authors:
+  - name: "HZNU-DoC-Lab"
+version: "0.1.0"
+date-released: 2026-12-27
+license: MIT
+repository-code: "https://github.com/HZNU-DoC-Lab/personality-framing-companion"
+keywords:
+  - language models
+  - personality framing
+  - activation steering
+  - interpretability

@@ -1,0 +1,49 @@
+{
+  "outputs": {
+    "figures": [
+      "build/paper/**/*.png"
+    ],
+    "statistics": [
+      "outputs/similarity.csv",
+      "outputs/m7_checked.csv"
+    ]
+  },
+  "verify": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "run.py",
+        "verify"
+      ]
+    }
+  ],
+  "statistics": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "run.py",
+        "statistics"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "replay_ipm.py"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "run.py",
+        "figures",
+        "--artwork"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Condition,Requested,Delivered,Total pairs
+4B BF16,"21,600",52,"21,600"
+4B local FP32,"21,600","21,600","21,600"
+0.8B BF16,"21,600",42,"21,600"
+0.8B local FP32,"21,600","21,600","21,600"
+4B rank controls,"16,800",73,"16,800"
